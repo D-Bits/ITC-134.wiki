@@ -9,4 +9,4 @@ GitHub is an online Git and collaboration service, managed by GitHub, Inc. It pr
 
 ## It's History
 
-Technically, it all started in 1991, with the publishing of the open-source Linux kernel. Initially, the Linux community relied on less ideal techniques to collaborate, and develop Linux software. Eventually, in 2008 (several years after the Git VCS was first created), the company Logical Awesome was founded as 
+Technically, it all started in 1991, with the publishing of the open-source Linux kernel. Initially, the Linux community relied on less ideal techniques to collaborate, and develop Linux software. Eventually, in 2007 (a couple years after the Git VCS was first created), the company Logical Awesome was founded as a Git-based service for version control and collaboration. A year later, it formally changed it's name to GitHub. By 2011, it was the world's largest source-code repository, with 10M users. 
