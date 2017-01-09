@@ -5,8 +5,8 @@ Formally created in 2005 by Linus Torvald and the Linux community as a replaceme
 
 ## What is GitHub?
 
-GitHub is an online Git and collaboration services, managed by GitHub, Inc. 
+GitHub is an online Git and collaboration service, managed by GitHub, Inc. It provides an effective and convenient platform for software developers to manage version control and project development, as well as open participation in development up to global community (depending on the license involved). It offers tools such as Web-based GUI, desktop app, collaboration tools, bug tracking, feature requests, task management, and wikis. 
 
 ## It's History
 
-Technically, it all started in 1991, with the publishing of the open-source Linux kernel. 
+Technically, it all started in 1991, with the publishing of the open-source Linux kernel. Initially, the Linux community relied on less ideal techniques to collaborate, and develop Linux software. Eventually, in 2008 (several years after the Git VCS was first created), the company Logical Awesome was founded as 
