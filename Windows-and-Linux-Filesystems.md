@@ -1,6 +1,14 @@
 
 # About
 
-These are in-class notes regarding the differences between the Windows and Android file systems, as well as the difference(s) between 32-bit and 64-bit architectures.
+These are in-class notes regarding the differences between the Windows and Linux/BSD file systems, as well as the difference(s) between 32-bit and 64-bit architectures.
 
-## Android File System 
+## Windows File System
+
+* Current file system in use: New Technology File System (NTFS)
+* Root: C:\ 
+
+## Linux and BSD File System 
+
+
+
