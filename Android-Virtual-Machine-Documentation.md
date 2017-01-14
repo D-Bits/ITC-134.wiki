@@ -19,5 +19,5 @@ This is a documentary on spinning up an Android 5.1 (Lolipop) virtual machine, u
 
 ##Resource Allocation
 
-*Recommended RAM: 1GB
-*Recommended no. of cores: 2 
+* Recommended RAM: 1GB
+* Recommended no. of cores: 2 
