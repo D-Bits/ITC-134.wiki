@@ -23,3 +23,6 @@ These are in-class notes regarding the differences between the Windows and Linux
 
 ### Important Directories
 
+* /lib: library (what allow an application to talk to the OS)
+* /bin: binary (something that has been compiled)
+* /etc: stores vital configuration files for the OS
