@@ -19,7 +19,10 @@ These are in-class notes regarding the differences between the Windows and Linux
 * dir: display Windows directories
 * cd: change directory
 
-# Linux and BSD File System 
+# Linux and BSD File System
+
+* Current file system: various
+* Root: / 
 
 ### Important Directories
 
