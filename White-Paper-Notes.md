@@ -11,4 +11,22 @@
 
 * The abstract: 1-2 paragraphs
 * Content: the meat and bones of your white paper
-* Citations/Bibliography 
+* Citations/Bibliography
+
+# White Paper Structure
+
+## Title 
+
+### Authors
+
+## Abstract
+
+### Introductiuon
+
+### Research 
+
+### Conclusion
+
+### Bibliography 
+
+ 
