@@ -13,6 +13,10 @@
 * Content: the meat and bones of your white paper
 * Citations/Bibliography
 
+Also...
+
+* Should use good grammar, and proper English 
+
 # White Paper Structure
 
 ## Title 
