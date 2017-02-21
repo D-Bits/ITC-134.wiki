@@ -19,6 +19,10 @@ dana      8786  0.7  0.6 411536 27292 ?        Sl   13:23   0:00 /usr/lib/gnome-
 dana      8911  0.0  0.0  12728  2168 pts/0    S+   13:23   0:00 grep term
 dana@mysql-debian:~$
 
+# Process Permissions
+
+* Proces permissionsto the filesystem are locked down by the user and group permissions 
+
 # Process Tree 
 
 systemd─┬─ModemManager─┬─{gdbus}
