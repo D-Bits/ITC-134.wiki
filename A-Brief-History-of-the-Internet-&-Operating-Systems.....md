@@ -11,4 +11,8 @@ This is a timeline of major events pertaining to the history and development of 
 * **1966:** Work on building ARPANET officially begins.
 
 Eventually, DARPA develops the Transmission Control Protocol (TCP), which later develops into the now standard TCP/IP and OSI model. 
+
+# Operating Systems 
+
+This is a timeline of major milestones in the development of operating systems
  
