@@ -1,4 +1,4 @@
-This is a timeline of major events pertaining to the history and development of the modern internet. 
+This is a timeline of major events pertaining to the history and development of the modern internet, according to [Melih Bilgil](https://www.youtube.com/watch?v=9hIQjrMHTv4). 
 
 * **1957:** Computers on worked on a single process at a time, in what’s known as batch processing. Computers were huge in size, could only be used through direct, physical access, which drove geeks insane. Time sharing was also invented this year, so a computer could share resources with multiple users.
 
