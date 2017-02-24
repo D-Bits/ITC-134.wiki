@@ -17,9 +17,15 @@ Eventually, DARPA develops the Transmission Control Protocol (TCP), which later 
 
 This is a timeline of major milestones in the development of operating systems
 
-* **1962:** The Atlas Supervisor is introduced to Manchester University's Atlas Computer, and is often considered to be the first OS
+* **1961:** The Burroughs Corporation creates the B5000 computer, along with the Master Control Program (MCP) OS. 
 
-* 
+* **1962:** The Atlas Supervisor is introduced to Manchester University's Atlas Computer, and is often considered to be the first OS. Danish computer scientist Brinch Hansen described it as "the most significant breakthrough in the history of operating systems.
+
+* **1964:** IBM announces the OS/365 operating system for its mainframe computers. This is also used in the Apollo Program.
+
+* **1974:** Control Program/Monitor (CP/M), the first widespread microcomputer OS, is released.
+
+* **1984:** MS DOS, Microsoft's first major operating system, is released. That same year, the first MacOS is released by Apple.
 
 * **1991:** Linus Torvalds publishes the original Linux kernel, leading to a whole family of operating systems. 
  
