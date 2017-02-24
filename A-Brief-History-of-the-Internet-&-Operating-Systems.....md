@@ -16,4 +16,10 @@ Eventually, DARPA develops the Transmission Control Protocol (TCP), which later 
 # Operating Systems 
 
 This is a timeline of major milestones in the development of operating systems
+
+* **1962:** The Atlas Supervisor is introduced to Manchester University's Atlas Computer, and is often considered to be the first OS
+
+* 
+
+* **1991:** Linus Torvalds publishes the original Linux kernel, leading to a whole family of operating systems. 
  
